@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Заголовок сторінки</title>
+    <link rel="stylesheet" href="./styles/style.css">
+
+    <meta property="og:title" content="Заголовок сторінки в OG">
+    <meta property="og:description" content="Опис сторінки в OG">
+    <meta property="og:image" content="https://example.com/image.jpg">
+    <meta property="og:url" content="https://example.com/">
+  </head>
+
+  <body>
+    <header>
+      <h1>Особистий сайт</h1>
+      <p>Який створений на основі готового шаблону</p>
+
+      <nav>
+        <ul>
+          <li><a href="index.html">Ця сторінка</a></li>
+          <li><a href="catalog.html">Інша сторінка</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <article>
+        <section>
+          <h2>Перша секція</h2>
+          <p>Вона про мене</p>
+          <img src="images/image.png" alt="Людина і пароплав">
+          <p>Але може бути й про семантику, я ще не вирішив.</p>
+        </section>
+
+        <section>
+          <h2>Друга секція</h2>
+          <p>Вона теж про мене</p>
+        </section>
+
+        <section>
+          <h2>І третя</h2>
+          <p>Ви вже мали почати здогадуватися.</p>
+        </section>
+      </article>
+    </main>
+
+    <footer>
+      <p>Сюди я б вписав інформацію про автора та посилання на інші сайти</p>
+    </footer>
+
+    <!-- сюди можна підключити jquery -->
+    <!-- <script src="scripts/app.js" defer></script> -->
+  </body>
+</html>
